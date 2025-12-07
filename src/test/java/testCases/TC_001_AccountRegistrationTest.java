@@ -6,7 +6,7 @@ import org.testng.annotations.Test;
 
 import pageObjects.AccountRegistrationPage;
 import pageObjects.HomePage;
-import testBases.BaseClass;
+import testBase.BaseClass;
 
 public class TC_001_AccountRegistrationTest extends BaseClass
 {

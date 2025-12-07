@@ -6,7 +6,7 @@ import org.testng.annotations.Test;
 import pageObjects.HomePage;
 import pageObjects.LoginPage;
 import pageObjects.MyAccountPage;
-import testBases.BaseClass;
+import testBase.BaseClass;
 import utilities.DataProviders;
 
 
