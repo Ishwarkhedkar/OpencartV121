@@ -1,0 +1,218 @@
+2025-12-06 13:40:16 INFO  TC_001_AccountRegistrationtTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 13:40:17 INFO  TC_001_AccountRegistrationtTest:20 - Clicked on My Account 
+2025-12-06 13:40:18 INFO  TC_001_AccountRegistrationtTest:23 - Clicked on Register 
+2025-12-06 13:40:18 INFO  TC_001_AccountRegistrationtTest:28 - Provided First Name 
+2025-12-06 13:40:18 INFO  TC_001_AccountRegistrationtTest:31 - Provided Last Name 
+2025-12-06 13:40:18 INFO  TC_001_AccountRegistrationtTest:35 - Provided Email 
+2025-12-06 13:40:19 INFO  TC_001_AccountRegistrationtTest:38 - Provided Telephone 
+2025-12-06 13:40:19 INFO  TC_001_AccountRegistrationtTest:41 - Provided Password 
+2025-12-06 13:40:19 INFO  TC_001_AccountRegistrationtTest:44 - Provided Confrmed Password 
+2025-12-06 13:40:19 INFO  TC_001_AccountRegistrationtTest:47 - Set Privacy Policy 
+2025-12-06 13:40:21 INFO  TC_001_AccountRegistrationtTest:50 - Clicked on Continue 
+2025-12-06 13:40:23 INFO  TC_001_AccountRegistrationtTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 13:40:26 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 13:40:29 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest
+2025-12-06 14:26:12 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:12 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:12 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:13 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:13 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:14 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:14 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:14 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-12-06 14:26:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-12-06 14:26:14 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2025-12-06 14:26:14 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2025-12-06 14:26:14 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-06 14:26:16 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-06 14:26:16 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-06 14:26:19 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-06 14:26:19 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-06 14:26:21 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-06 14:26:21 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-06 14:26:33 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-06 14:26:33 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2025-12-06 14:26:35 INFO  TC_003_LoginDDT:76 - **** Finished TC_003_LoginDDT *****
+2025-12-06 15:08:28 INFO  TC_001_AccountRegistrationTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 15:08:28 INFO  TC_001_AccountRegistrationTest:20 - Clicked on My Account 
+2025-12-06 15:08:29 INFO  TC_001_AccountRegistrationTest:23 - Clicked on Register 
+2025-12-06 15:08:29 INFO  TC_001_AccountRegistrationTest:28 - Provided First Name 
+2025-12-06 15:08:29 INFO  TC_001_AccountRegistrationTest:31 - Provided Last Name 
+2025-12-06 15:08:29 INFO  TC_001_AccountRegistrationTest:35 - Provided Email 
+2025-12-06 15:08:30 INFO  TC_001_AccountRegistrationTest:38 - Provided Telephone 
+2025-12-06 15:08:30 INFO  TC_001_AccountRegistrationTest:41 - Provided Password 
+2025-12-06 15:08:30 INFO  TC_001_AccountRegistrationTest:44 - Provided Confrmed Password 
+2025-12-06 15:08:30 INFO  TC_001_AccountRegistrationTest:47 - Set Privacy Policy 
+2025-12-06 15:08:31 INFO  TC_001_AccountRegistrationTest:50 - Clicked on Continue 
+2025-12-06 15:08:33 INFO  TC_001_AccountRegistrationTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 15:08:36 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 15:08:38 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest
+2025-12-06 15:09:27 INFO  TC_001_AccountRegistrationTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 15:09:28 INFO  TC_001_AccountRegistrationTest:20 - Clicked on My Account 
+2025-12-06 15:09:28 INFO  TC_001_AccountRegistrationTest:23 - Clicked on Register 
+2025-12-06 15:09:29 INFO  TC_001_AccountRegistrationTest:28 - Provided First Name 
+2025-12-06 15:09:29 INFO  TC_001_AccountRegistrationTest:31 - Provided Last Name 
+2025-12-06 15:09:29 INFO  TC_001_AccountRegistrationTest:35 - Provided Email 
+2025-12-06 15:09:29 INFO  TC_001_AccountRegistrationTest:38 - Provided Telephone 
+2025-12-06 15:09:29 INFO  TC_001_AccountRegistrationTest:41 - Provided Password 
+2025-12-06 15:09:29 INFO  TC_001_AccountRegistrationTest:44 - Provided Confrmed Password 
+2025-12-06 15:09:29 INFO  TC_001_AccountRegistrationTest:47 - Set Privacy Policy 
+2025-12-06 15:09:30 INFO  TC_001_AccountRegistrationTest:50 - Clicked on Continue 
+2025-12-06 15:09:32 INFO  TC_001_AccountRegistrationTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 15:09:43 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 15:09:45 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest
+2025-12-06 15:11:15 INFO  TC_001_AccountRegistrationTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 15:11:16 INFO  TC_001_AccountRegistrationTest:20 - Clicked on My Account 
+2025-12-06 15:11:18 INFO  TC_001_AccountRegistrationTest:23 - Clicked on Register 
+2025-12-06 15:11:22 INFO  TC_001_AccountRegistrationTest:28 - Provided First Name 
+2025-12-06 15:11:22 INFO  TC_001_AccountRegistrationTest:31 - Provided Last Name 
+2025-12-06 15:11:22 INFO  TC_001_AccountRegistrationTest:35 - Provided Email 
+2025-12-06 15:11:22 INFO  TC_001_AccountRegistrationTest:38 - Provided Telephone 
+2025-12-06 15:11:22 INFO  TC_001_AccountRegistrationTest:41 - Provided Password 
+2025-12-06 15:11:22 INFO  TC_001_AccountRegistrationTest:44 - Provided Confrmed Password 
+2025-12-06 15:11:22 INFO  TC_001_AccountRegistrationTest:47 - Set Privacy Policy 
+2025-12-06 15:11:25 INFO  TC_001_AccountRegistrationTest:50 - Clicked on Continue 
+2025-12-06 15:11:28 INFO  TC_001_AccountRegistrationTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 15:11:40 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 15:11:42 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest
+2025-12-06 15:11:55 INFO  TC_001_AccountRegistrationTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 15:11:56 INFO  TC_001_AccountRegistrationTest:20 - Clicked on My Account 
+2025-12-06 15:11:57 INFO  TC_001_AccountRegistrationTest:23 - Clicked on Register 
+2025-12-06 15:11:57 INFO  TC_001_AccountRegistrationTest:28 - Provided First Name 
+2025-12-06 15:11:57 INFO  TC_001_AccountRegistrationTest:31 - Provided Last Name 
+2025-12-06 15:11:57 INFO  TC_001_AccountRegistrationTest:35 - Provided Email 
+2025-12-06 15:11:57 INFO  TC_001_AccountRegistrationTest:38 - Provided Telephone 
+2025-12-06 15:11:57 INFO  TC_001_AccountRegistrationTest:41 - Provided Password 
+2025-12-06 15:11:57 INFO  TC_001_AccountRegistrationTest:44 - Provided Confrmed Password 
+2025-12-06 15:11:57 INFO  TC_001_AccountRegistrationTest:47 - Set Privacy Policy 
+2025-12-06 15:11:58 INFO  TC_001_AccountRegistrationTest:50 - Clicked on Continue 
+2025-12-06 15:12:00 INFO  TC_001_AccountRegistrationTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 15:13:09 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 15:13:13 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest
+2025-12-06 15:16:23 INFO  TC_001_AccountRegistrationTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 15:16:24 INFO  TC_001_AccountRegistrationTest:20 - Clicked on My Account 
+2025-12-06 15:16:24 INFO  TC_001_AccountRegistrationTest:23 - Clicked on Register 
+2025-12-06 15:16:24 INFO  TC_001_AccountRegistrationTest:28 - Provided First Name 
+2025-12-06 15:16:25 INFO  TC_001_AccountRegistrationTest:31 - Provided Last Name 
+2025-12-06 15:16:25 INFO  TC_001_AccountRegistrationTest:35 - Provided Email 
+2025-12-06 15:16:25 INFO  TC_001_AccountRegistrationTest:38 - Provided Telephone 
+2025-12-06 15:16:25 INFO  TC_001_AccountRegistrationTest:41 - Provided Password 
+2025-12-06 15:16:25 INFO  TC_001_AccountRegistrationTest:44 - Provided Confrmed Password 
+2025-12-06 15:16:25 INFO  TC_001_AccountRegistrationTest:47 - Set Privacy Policy 
+2025-12-06 15:16:26 INFO  TC_001_AccountRegistrationTest:50 - Clicked on Continue 
+2025-12-06 15:16:28 INFO  TC_001_AccountRegistrationTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 15:16:31 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 15:16:33 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest
+2025-12-06 15:21:13 INFO  TC_001_AccountRegistrationTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 15:21:13 INFO  TC_001_AccountRegistrationTest:20 - Clicked on My Account 
+2025-12-06 15:21:14 INFO  TC_001_AccountRegistrationTest:23 - Clicked on Register 
+2025-12-06 15:21:14 INFO  TC_001_AccountRegistrationTest:28 - Provided First Name 
+2025-12-06 15:21:14 INFO  TC_001_AccountRegistrationTest:31 - Provided Last Name 
+2025-12-06 15:21:14 INFO  TC_001_AccountRegistrationTest:35 - Provided Email 
+2025-12-06 15:21:14 INFO  TC_001_AccountRegistrationTest:38 - Provided Telephone 
+2025-12-06 15:21:14 INFO  TC_001_AccountRegistrationTest:41 - Provided Password 
+2025-12-06 15:21:15 INFO  TC_001_AccountRegistrationTest:44 - Provided Confrmed Password 
+2025-12-06 15:21:15 INFO  TC_001_AccountRegistrationTest:47 - Set Privacy Policy 
+2025-12-06 15:21:16 INFO  TC_001_AccountRegistrationTest:50 - Clicked on Continue 
+2025-12-06 15:21:18 INFO  TC_001_AccountRegistrationTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 15:21:20 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 15:21:23 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest
+2025-12-06 17:00:09 INFO  TC_001_AccountRegistrationTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 17:00:10 INFO  TC_001_AccountRegistrationTest:20 - Clicked on My Account 
+2025-12-06 17:00:11 INFO  TC_001_AccountRegistrationTest:23 - Clicked on Register 
+2025-12-06 17:00:11 INFO  TC_001_AccountRegistrationTest:28 - Provided First Name 
+2025-12-06 17:00:12 INFO  TC_001_AccountRegistrationTest:31 - Provided Last Name 
+2025-12-06 17:00:12 INFO  TC_001_AccountRegistrationTest:35 - Provided Email 
+2025-12-06 17:00:12 INFO  TC_001_AccountRegistrationTest:38 - Provided Telephone 
+2025-12-06 17:00:12 INFO  TC_001_AccountRegistrationTest:41 - Provided Password 
+2025-12-06 17:00:13 INFO  TC_001_AccountRegistrationTest:44 - Provided Confrmed Password 
+2025-12-06 17:00:13 INFO  TC_001_AccountRegistrationTest:47 - Set Privacy Policy 
+2025-12-06 17:00:14 INFO  TC_001_AccountRegistrationTest:50 - Clicked on Continue 
+2025-12-06 17:00:17 INFO  TC_001_AccountRegistrationTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 17:00:22 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 17:00:26 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest
+2025-12-06 17:01:20 INFO  TC_001_AccountRegistrationTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 17:01:21 INFO  TC_001_AccountRegistrationTest:20 - Clicked on My Account 
+2025-12-06 17:01:23 INFO  TC_001_AccountRegistrationTest:23 - Clicked on Register 
+2025-12-06 17:01:23 INFO  TC_001_AccountRegistrationTest:28 - Provided First Name 
+2025-12-06 17:01:24 INFO  TC_001_AccountRegistrationTest:31 - Provided Last Name 
+2025-12-06 17:01:24 INFO  TC_001_AccountRegistrationTest:35 - Provided Email 
+2025-12-06 17:01:24 INFO  TC_001_AccountRegistrationTest:38 - Provided Telephone 
+2025-12-06 17:01:24 INFO  TC_001_AccountRegistrationTest:41 - Provided Password 
+2025-12-06 17:01:25 INFO  TC_001_AccountRegistrationTest:44 - Provided Confrmed Password 
+2025-12-06 17:01:25 INFO  TC_001_AccountRegistrationTest:47 - Set Privacy Policy 
+2025-12-06 17:01:26 INFO  TC_001_AccountRegistrationTest:50 - Clicked on Continue 
+2025-12-06 17:01:28 INFO  TC_001_AccountRegistrationTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 17:01:56 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 17:02:01 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest
+2025-12-06 17:26:22 INFO  TC_001_AccountRegistrationTest:16 - Strating TC_001_AccountRegistrationtTest
+2025-12-06 17:26:23 INFO  TC_001_AccountRegistrationTest:20 - Clicked on My Account 
+2025-12-06 17:26:24 INFO  TC_001_AccountRegistrationTest:23 - Clicked on Register 
+2025-12-06 17:26:24 INFO  TC_001_AccountRegistrationTest:28 - Provided First Name 
+2025-12-06 17:26:24 INFO  TC_001_AccountRegistrationTest:31 - Provided Last Name 
+2025-12-06 17:26:24 INFO  TC_001_AccountRegistrationTest:35 - Provided Email 
+2025-12-06 17:26:24 INFO  TC_001_AccountRegistrationTest:38 - Provided Telephone 
+2025-12-06 17:26:24 INFO  TC_001_AccountRegistrationTest:41 - Provided Password 
+2025-12-06 17:26:24 INFO  TC_001_AccountRegistrationTest:44 - Provided Confrmed Password 
+2025-12-06 17:26:25 INFO  TC_001_AccountRegistrationTest:47 - Set Privacy Policy 
+2025-12-06 17:26:26 INFO  TC_001_AccountRegistrationTest:50 - Clicked on Continue 
+2025-12-06 17:26:28 INFO  TC_001_AccountRegistrationTest:62 - Finished TC_001_AccountRegistrationtTest
+2025-12-06 17:26:31 INFO  TC_002_LoginTest:17 - Starting TC_002_LoginTest
+2025-12-06 17:26:34 INFO  TC_002_LoginTest:46 -  Finished TC_002_LoginTest

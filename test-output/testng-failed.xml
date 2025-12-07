@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="utilities.ExtentReportManager"/>
+  </listeners>
+  <test thread-count="5" name="OpenCart Test(failed)">
+    <parameter name="browser" value="chrome"/>
+    <groups>
+      <run>
+        <include name="Master"/>
+        <exclude name=""/>
+      </run>
+    </groups>
+    <classes>
+      <class name="testCases.TC_002_LoginTest">
+        <methods>
+          <include name="setup"/>
+          <include name="test_Login"/>
+          <include name="teadDown"/>
+        </methods>
+      </class> <!-- testCases.TC_002_LoginTest -->
+      <class name="testCases.TC_001_AccountRegistrationtTest">
+        <methods>
+          <include name="test_account_Registration"/>
+          <include name="setup"/>
+          <include name="teadDown"/>
+        </methods>
+      </class> <!-- testCases.TC_001_AccountRegistrationtTest -->
+    </classes>
+  </test> <!-- OpenCart Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
